@@ -3,7 +3,7 @@ function addVideos() {
   var ui = SpreadsheetApp.getUi();
   
   // regular expression used to parse the various formats of Youtube video URLs
-  const regExp = /(?:(?:\?v=)|(?:youtu\.be\/)|(?:youtube\.com\/embed\/))([^\&\n\?]+)/i;
+  const regExp = /(?:(?:\?v=)|(?:youtu\.be\/)|(?:youtube\.com\/embed\/))([^\&\n\?]+)(?:\?si?:([^\&\n\?]+))?/i;
 
   // asks for the ID of the Youtube playlist to add videos to
   var playlist_prompt = ui.prompt("Enter playlist id (list parameter in url, for example: youtube.com/watch?v=2...b0&list=PL...7X is PL...7X)");
